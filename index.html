@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decode Age — NMN Quantity Discount Demo</title>
+
+   <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="pdp">
+      <section class="pdp__gallery" aria-label="Product image">
+        <div class="pdp__image-placeholder">
+          <img
+            id="productImage"
+            src="https://media.istockphoto.com/id/2024514092/photo/vaccine-production-facility-medication-manufacturing-process-glass-vials-with-orange-caps-on.jpg?s=2048x2048&w=is&k=20&c=FB0wAERqW8Zpwyy8ferA8gE0Mm61TB3RGMPM-8mxdBE="
+            alt="Decode Age NMN 250mg"
+          />
+        </div>
+      </section>
+
+      <section class="pdp__info">
+        <header class="pdp__header">
+          <p class="pdp__eyebrow">CLINICALLY STUDIED · BESTSELLER</p>
+          <h1 class="pdp__title">β-NMN | Beta-Nicotinamide Mononucleotide</h1>
+          <p class="pdp__rating" aria-label="4.6 out of 5, 150 reviews">
+            ★★★★★ <span>4.6 (150 reviews)</span>
+          </p>
+        </header>
+
+        <section class="pdp__section" aria-label="Select strength">
+          <p class="pdp__label" id="strengthLabel">
+            Strength: <strong>250mg</strong>
+          </p>
+          <div
+            class="strength-selector"
+            id="strengthSelector"
+            role="group"
+            aria-label="Strength"
+          >
+            <button
+              type="button"
+              class="strength-option"
+              data-strength="250"
+              aria-pressed="true"
+            >
+              250mg
+            </button>
+            <button
+              type="button"
+              class="strength-option"
+              data-strength="500"
+              aria-pressed="false"
+            >
+              500mg
+            </button>
+            <button
+              type="button"
+              class="strength-option"
+              data-strength="1000"
+              aria-pressed="false"
+            >
+              1000mg
+            </button>
+          </div>
+        </section>
+
+        <section
+          class="pdp__section discount-engine"
+          aria-label="Choose quantity and view savings"
+        >
+          <p class="pdp__label">How many bottles?</p>
+
+          <div class="qty-stepper" id="qtyStepper">
+            <button
+              type="button"
+              class="qty-btn"
+              id="qtyMinus"
+              aria-label="Decrease quantity"
+            >
+              &minus;
+            </button>
+            <input
+              type="number"
+              id="qtyInput"
+              class="qty-input"
+              value="1"
+              min="1"
+              max="99"
+              inputmode="numeric"
+              aria-label="Quantity of bottles"
+            />
+            <button
+              type="button"
+              class="qty-btn"
+              id="qtyPlus"
+              aria-label="Increase quantity"
+            >
+              +
+            </button>
+          </div>
+
+          <ul
+            class="tier-ladder"
+            id="tierLadder"
+            aria-label="Volume discount tiers"
+          ></ul>
+
+          <p
+            class="tier-nudge"
+            id="tierNudge"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+
+        <section
+          class="pdp__section price-summary"
+          id="priceSummary"
+          aria-live="polite"
+        >
+          <div class="price-row">
+            <span class="price-current" id="priceCurrent">&#8377;0</span>
+            <span class="price-original" id="priceOriginal">&#8377;0</span>
+            <span class="price-badge" id="priceBadge">SAVE 0%</span>
+          </div>
+          <p class="price-per-capsule" id="pricePerCapsule"></p>
+          <p class="price-savings" id="priceSavingsAmount"></p>
+        </section>
+
+        <button type="button" class="add-to-cart-btn" id="addToCartBtn">
+          Add to Cart
+        </button>
+      </section>
+    </main>
+
+    <button type="button" class="cart-fab" id="cartFab" aria-label="Open cart">
+      🛒 <span class="cart-fab__count" id="cartCount">0</span>
+    </button>
+
+    <div class="cart-overlay" id="cartOverlay" hidden></div>
+    <aside
+      class="cart-drawer"
+      id="cartDrawer"
+      aria-hidden="true"
+      aria-label="Shopping cart"
+    ></aside>
+
+    <button type="button" class="cart-fab" id="cartFab" aria-label="Open cart">
+      🛒 <span class="cart-fab__count" id="cartCount">0</span>
+    </button>
+
+    <div class="cart-overlay" id="cartOverlay" hidden></div>
+    <aside
+      class="cart-drawer"
+      id="cartDrawer"
+      aria-hidden="true"
+      aria-label="Shopping cart"
+    ></aside>
+    <script src="./script.js"></script>
+  </body>
+</html>
