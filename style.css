@@ -84,7 +84,7 @@ body {
 }
 @media (min-width: 900px) {
   .pdp__info {
-    max-width: 70%;
+    margin: 0 auto;
   }
 }
 .pdp__gallery {
